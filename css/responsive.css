@@ -1,0 +1,517 @@
+
+/* ==========================================
+   MONT CAVIAN
+   RESPONSIVE STYLESHEET
+========================================== */
+
+
+/* ==========================================
+   LARGE DESKTOP / SMALL LAPTOP
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .navbar {
+        padding: 28px 50px;
+    }
+
+    .hero h1 {
+        font-size: 72px;
+    }
+
+    .page-hero h1 {
+        font-size: 64px;
+    }
+
+    .hero p,
+    .page-hero p {
+        font-size: 20px;
+    }
+
+    .introduction,
+    .services,
+    .approach,
+    .cta {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .introduction h2,
+    .services h2,
+    .approach h2 {
+        font-size: 48px;
+    }
+
+    .cta h2 {
+        font-size: 52px;
+    }
+
+    .services-grid {
+        gap: 20px;
+    }
+
+}
+
+
+/* ==========================================
+   TABLETS
+========================================== */
+
+@media (max-width: 992px) {
+
+    .navbar {
+        padding: 24px 35px;
+    }
+
+    .logo {
+        font-size: 22px;
+        letter-spacing: 5px;
+    }
+
+    .nav-links {
+        gap: 25px;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+
+    .hero h1,
+    .page-hero h1 {
+        font-size: 56px;
+    }
+
+    .hero p,
+    .page-hero p {
+        font-size: 19px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .timeline-items {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    .introduction,
+    .services,
+    .approach,
+    .cta {
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+
+    .introduction h2,
+    .services h2,
+    .approach h2 {
+        font-size: 44px;
+    }
+
+    .cta h2 {
+        font-size: 48px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .service-item {
+        padding: 32px;
+        min-height: 220px;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE / SMALL TABLETS
+========================================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        gap: 18px;
+        padding: 22px 20px;
+    }
+
+    .logo {
+        font-size: 21px;
+        letter-spacing: 5px;
+    }
+
+    .nav-links {
+        gap: 22px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero,
+    .page-hero {
+        padding: 180px 25px 85px;
+        min-height: 85vh;
+    }
+
+    .hero h1,
+    .page-hero h1 {
+        font-size: 46px;
+        line-height: 1.1;
+    }
+
+    .hero p,
+    .page-hero p {
+        font-size: 18px;
+        line-height: 1.8;
+    }
+
+    .hero .subtitle,
+    .page-hero .subtitle {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .button {
+        padding: 16px 36px;
+    }
+
+    .introduction,
+    .services,
+    .approach,
+    .cta {
+        padding: 85px 28px;
+    }
+
+    .introduction h2,
+    .services h2,
+    .approach h2 {
+        font-size: 38px;
+        line-height: 1.2;
+        letter-spacing: -1px;
+    }
+
+    .cta h2 {
+        font-size: 40px;
+        line-height: 1.2;
+    }
+
+    .introduction p,
+    .services-content > p,
+    .approach p,
+    .cta p {
+        font-size: 16px;
+        line-height: 1.85;
+    }
+
+    .introduction .subtitle,
+    .services .subtitle,
+    .approach .subtitle,
+    .cta .subtitle {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .services-content > p {
+        margin-bottom: 40px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .service-item {
+        min-height: auto;
+        padding: 32px;
+    }
+
+    .service-item h3 {
+        font-size: 21px;
+    }
+
+    .service-item p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .about-section,
+    .principles,
+    .timeline {
+        padding: 85px 0;
+    }
+
+    .about-text {
+        font-size: 18px;
+        line-height: 1.8;
+    }
+
+    .section-title {
+        margin-bottom: 45px;
+    }
+
+    .section-title h2 {
+        font-size: 40px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 32px;
+    }
+
+    .timeline-item {
+        padding: 28px;
+    }
+
+    .contact-card {
+        padding: 35px;
+    }
+
+    .contact-card h2 {
+        font-size: 28px;
+    }
+
+    .legal-content {
+        padding: 40px;
+    }
+
+    footer {
+        padding: 60px 35px 30px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer-bottom {
+        margin-top: 45px;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 20px 16px;
+        gap: 16px;
+    }
+
+    .logo {
+        font-size: 18px;
+        letter-spacing: 4px;
+    }
+
+    .nav-links {
+        gap: 17px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero,
+    .page-hero {
+        padding: 165px 20px 70px;
+    }
+
+    .hero h1,
+    .page-hero h1 {
+        font-size: clamp(34px, 9vw, 40px);
+        line-height: 1.12;
+    }
+
+    .hero p,
+    .page-hero p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .hero .subtitle,
+    .page-hero .subtitle {
+        font-size: 10px;
+        letter-spacing: 2.5px;
+    }
+
+    .button {
+        padding: 15px 30px;
+        font-size: 14px;
+    }
+
+    .introduction,
+    .services,
+    .approach,
+    .cta {
+        padding: 70px 22px;
+    }
+
+    .introduction h2,
+    .services h2,
+    .approach h2 {
+        font-size: 33px;
+        line-height: 1.2;
+        letter-spacing: -.8px;
+    }
+
+    .cta h2 {
+        font-size: 35px;
+        line-height: 1.2;
+    }
+
+    .introduction p,
+    .services-content > p,
+    .approach p,
+    .cta p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .introduction .subtitle,
+    .services .subtitle,
+    .approach .subtitle,
+    .cta .subtitle {
+        font-size: 10px;
+        letter-spacing: 2.5px;
+        margin-bottom: 20px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .service-item {
+        padding: 27px;
+        border-radius: 10px;
+    }
+
+    .service-item h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .service-item p {
+        font-size: 14px;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+
+    .about-text {
+        font-size: 16px;
+    }
+
+    .card {
+        padding: 28px;
+    }
+
+    .contact-card {
+        padding: 28px;
+    }
+
+    .contact-card h2 {
+        font-size: 26px;
+    }
+
+    .legal-content {
+        padding: 28px 22px;
+    }
+
+    .legal-content h2 {
+        font-size: 26px;
+    }
+
+    .legal-content p,
+    .legal-content li {
+        font-size: 16px;
+    }
+
+    footer {
+        padding: 50px 25px 25px;
+    }
+
+    .footer-brand h2 {
+        font-size: 21px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+
+}
+
+
+/* ==========================================
+   EXTRA SMALL DEVICES
+========================================== */
+
+@media (max-width: 360px) {
+
+    .logo {
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero h1,
+    .page-hero h1 {
+        font-size: 32px;
+    }
+
+    .introduction h2,
+    .services h2,
+    .approach h2 {
+        font-size: 29px;
+    }
+
+    .cta h2 {
+        font-size: 31px;
+    }
+
+    .service-item {
+        padding: 23px;
+    }
+
+}
+
+
+/* ==========================================
+   LANDSCAPE MOBILE
+========================================== */
+
+@media (max-width: 768px) and (orientation: landscape) {
+
+    .hero,
+    .page-hero {
+        min-height: auto;
+        padding-top: 150px;
+        padding-bottom: 70px;
+    }
+
+}
